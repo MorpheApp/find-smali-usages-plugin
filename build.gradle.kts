@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "app.morphe"
-version = "0.9.1"
+version = "0.9.2"
 
 val studioPath = providers.gradleProperty("studioPath")
     .orElse(providers.environmentVariable("ANDROID_STUDIO_HOME"))
@@ -41,8 +41,8 @@ tasks.jar {
 intellijPlatform {
     pluginConfiguration {
         ideaVersion {
-            sinceBuild = "262"
-            untilBuild = "262.*"
+            sinceBuild = "262.0"
+            untilBuild = providers.provider { null }
         }
     }
 }
